@@ -1,0 +1,45 @@
+{
+  "$schema": "https://tree-sitter.github.io/tree-sitter/assets/schemas/config.schema.json",
+  "grammars": [
+    {
+      "name": "orb",
+      "camelcase": "ORB",
+      "title": "ORB Template Language",
+      "scope": "source.orb",
+      "file-types": [
+        "orb"
+      ],
+      "highlights": "queries/highlights.scm",
+      "tags": "queries/tags.scm",
+      "folds": "queries/folds.scm",
+      "locals": "queries/locals.scm",
+      "injections": "queries/injections.scm",
+      "indent": "queries/indent.scm",
+      "injection-regex": "^orb$",
+      "class-name": "TreeSitterORB"
+    }
+  ],
+  "metadata": {
+    "version": "0.1.0",
+    "license": "MIT",
+    "description": "The ORB template language for Ruby",
+    "authors": [
+      {
+        "name": "KUY.io Inc.",
+        "email": "dev@kuy.io"
+      }
+    ],
+    "links": {
+      "repository": "https://github.com/kuyio/tree-sitter-orb"
+    }
+  },
+  "bindings": {
+    "c": true,
+    "go": true,
+    "node": true,
+    "python": true,
+    "rust": true,
+    "swift": true,
+    "zig": false
+  }
+}

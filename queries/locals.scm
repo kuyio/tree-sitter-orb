@@ -1,0 +1,1 @@
+; Not declaring scopes/defs; Ruby handles variables.
